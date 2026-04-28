@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Backend Menu Management</title>
+  <link rel="stylesheet" href="manage_menu.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img class="logo" src="../images/logo_green.png" alt="Cafe Magari">
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item">Dashboard</a>
+        <a href="#" class="nav-item active">Menu</a>
+        <a href="manage_orders.html" class="nav-item">Order/Table</a>
+      </nav>
+      <button class="logout-btn">Logout</button>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+      <!-- Categories -->
+      <section class="categories">
+        <div class="categories-header">
+          <h2>Categories</h2>
+          <!-- <button class="add-category-btn">Add New Category</button> -->
+        </div>
+        <div class="category-cards">
+          <div class="card active">All<br><span>116 items</span></div>
+          <div class="card">Pasta<br><span>20 items</span></div>
+          <div class="card">Pizza<br><span>15 items</span></div>
+          <div class="card">Salad<br><span>10 items</span></div>
+          <div class="card">Dessert<br><span>18 items</span></div>
+        </div>
+      </section>
+      <!-- Tabs -->
+        <div class="categories-header">
+          <h2>Menu</h2>
+          <div class="search-bar inter">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput" placeholder="Search by name or ID" />
+          </div>
+          <button id="addNewDishBtn" class="add-category-btn">Add Menu Item</button>
+        </div>
+      <!-- Menu table -->
+      <table class="menu-table">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Product Name</th>
+                <th>Item ID</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Availability</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody id="menuTableBody">
+          <!-- Sample row -->
+          <!-- <tr>
+            <td><img src="/images/dish1.png" alt="Food"></td>
+            <td>
+              <strong>Pasta Primavera</strong>
+            </td>
+            <td>#22314644</td>
+            <td>Pasta</td>
+            <td>Rs. 350</td>
+            <td class="in-stock">In Stock</td>
+            <td class="actions">
+                <i class="fa-regular fa-pen-to-square"></i>
+                <i class="fa-solid fa-trash"></i>
+            </td>
+          </tr> -->
+          <!-- Repeat similar rows -->
+        </tbody>
+      </table>
+    </main>
+<!-- -------------add menu item-------------------------------------------------------------------------- -->
+    <div class="overlay" id="addDishOverlay">
+  <div class="add-dish-panel">
+    <div class="panel-header">
+      <h2 id="dishPanelTitle">Add New Dish</h2>
+      <i class="fa-solid fa-arrow-right close-btn"></i>
+    </div>
+    <hr />
+
+    <div class="image-upload">
+      <div class="img-placeholder" id="imagePreview">
+        <i class="fa-regular fa-image fa-2x"></i>
+        <p>Select icon here</p>
+      </div>
+      <input type="file" id="dishImageInput" accept="image/*" style="display: none;" />
+      <a href="#" class="change-icon" id="triggerImageInput">Change Icon</a>
+    </div>
+
+
+    <form class="dish-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" placeholder="Enter dish name" />
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <select>
+            <option>All</option>
+            <option>Pasta</option>
+            <option>Pizza</option>
+            <option>Salad</option>
+            <option>Dessert</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Price</label>
+        <input type="text" placeholder="Enter dish price" />
+        </div>
+        <div class="form-group">
+          <label>Stock</label>
+          <select>
+            <option>In Stock</option>
+            <option>Out of Stock</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Description</label>
+        <textarea placeholder="Enter description"></textarea>
+      </div>
+
+      <div class="form-actions">
+        <a href="#" class="cancel-btn">Cancel</a>
+        <button type="submit" class="save-btn">Save</button>
+      </div>
+    </form>
+  </div>
+</div>
+  </div>
+<script src="manage_menu.js"></script>
+</body>
+</html>

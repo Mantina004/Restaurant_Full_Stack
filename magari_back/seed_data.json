@@ -1,0 +1,362 @@
+[
+  {
+    "item_id": "MAG10000",
+    "name": "Pasta Primavera",
+    "category": "pastas",
+    "price": 350.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Pasta tossed with vegetables in a light sauce.",
+    "image_url": "../images/dish1.png"
+  },
+  {
+    "item_id": "MAG10001",
+    "name": "Shrimp Scampi",
+    "category": "pastas",
+    "price": 550.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "shrimp in garlic butter sauce with pasta",
+    "image_url": "../images/dish2.png"
+  },
+  {
+    "item_id": "MAG10002",
+    "name": "Chicken Alfredo Pasta",
+    "category": "pastas",
+    "price": 450.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Creamy pasta with chicken and Alfredo sauce.",
+    "image_url": "../images/dish3.png"
+  },
+  {
+    "item_id": "MAG10003",
+    "name": "Spinach Fettuccine",
+    "category": "pastas",
+    "price": 280.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Spinach fettuccine tossed with creamy ricotta and basil.",
+    "image_url": "../images/dish4.png"
+  },
+  {
+    "item_id": "MAG10004",
+    "name": "Spaghetti Bolognese",
+    "category": "pastas",
+    "price": 400.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Pasta with rich meat tomato sauce.",
+    "image_url": "../images/dish5.png"
+  },
+  {
+    "item_id": "MAG10005",
+    "name": "Caprese Salad",
+    "category": "salads",
+    "price": 320.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Tomato, mozzarella, and basil salad.",
+    "image_url": "../images/dish6.png"
+  },
+  {
+    "item_id": "MAG10006",
+    "name": "Verdure Rustica Pizza",
+    "category": "pizza",
+    "price": 380.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Roasted vegetables, microgreens, mozzarella.",
+    "image_url": "../images/dish7.png"
+  },
+  {
+    "item_id": "MAG10007",
+    "name": "Grilled Steak Salad",
+    "category": "salads",
+    "price": 600.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Sliced steak on greens with dressing.",
+    "image_url": "../images/dish8.png"
+  },
+  {
+    "item_id": "MAG10008",
+    "name": "Seafood Pasta",
+    "category": "pastas",
+    "price": 620.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Pasta with mussels, shrimp, and garlic sauce.",
+    "image_url": "../images/dish15.png"
+  },
+  {
+    "item_id": "MAG10009",
+    "name": "Spaghetti Pomodoro",
+    "category": "pastas",
+    "price": 360.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Pasta in fresh tomato and basil sauce.",
+    "image_url": "../images/dish10.png"
+  },
+  {
+    "item_id": "MAG10010",
+    "name": "Spaghetti alla Marinara",
+    "category": "pastas",
+    "price": 380.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Marinara sauce, fresh ricotta cheese, and basil leaves.",
+    "image_url": "../images/dish11.png"
+  },
+  {
+    "item_id": "MAG10011",
+    "name": "Cannoli",
+    "category": "dessert",
+    "price": 250.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Italian dessert with ricotta filling",
+    "image_url": "../images/dish12.png"
+  },
+  {
+    "item_id": "MAG10012",
+    "name": "Panettone",
+    "category": "dessert",
+    "price": 450.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Italian Christmas bread with dried fruits",
+    "image_url": "../images/dish13.png"
+  },
+  {
+    "item_id": "MAG10013",
+    "name": "Panna Cotta",
+    "category": "dessert",
+    "price": 300.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Italian creamy dessert with berries",
+    "image_url": "../images/dish14.png"
+  },
+  {
+    "item_id": "MAG10014",
+    "name": "Pesto Gnocchi",
+    "category": "pastas",
+    "price": 300.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Creamy pesto gnocchi with zucchini",
+    "image_url": "../images/dish16.png"
+  },
+  {
+    "item_id": "MAG10015",
+    "name": "Lasagna al forno",
+    "category": "pastas",
+    "price": 480.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Baked pasta with meat sauce and melted cheese.",
+    "image_url": "../images/dish17.png"
+  },
+  {
+    "item_id": "MAG10016",
+    "name": "Spicy Jalape\u00f1o Pizza",
+    "category": "pizza",
+    "price": 480.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "with Hot Honey and Coppa Salami",
+    "image_url": "../images/dish18.png"
+  },
+  {
+    "item_id": "MAG10017",
+    "name": "Classic Pepperoni",
+    "category": "pizza",
+    "price": 480.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Classic pizza topped with spicy pepperoni and gooey cheese.",
+    "image_url": "../images/dish19.png"
+  },
+  {
+    "item_id": "MAG10018",
+    "name": "Mediterranean Pizza",
+    "category": "pizza",
+    "price": 480.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "rtichokes, olives, roasted peppers, and herbed ricotta.",
+    "image_url": "../images/dish20.png"
+  },
+  {
+    "item_id": "MAG10019",
+    "name": "Grilled Veggie Pesto Pizza",
+    "category": "pizza",
+    "price": 480.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "pesto, grilled zucchini, onions, and fresh basil.",
+    "image_url": "../images/dish21.png"
+  },
+  {
+    "item_id": "MAG10020",
+    "name": "Fiery Spinach & Jalape\u00f1o",
+    "category": "pizza",
+    "price": 480.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "jalape\u00f1os, caramelized onions, spinach, and chili drizzle.",
+    "image_url": "../images/dish22.png"
+  },
+  {
+    "item_id": "MAG10021",
+    "name": "Arugula Prosciutto Pizza",
+    "category": "pizza",
+    "price": 520.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Prosciutto Pizza with Arugula, Balsamic Glaze",
+    "image_url": "../images/dish23.png"
+  },
+  {
+    "item_id": "MAG10022",
+    "name": "Truffle Funghi",
+    "category": "pizza",
+    "price": 590.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "wild mushrooms, mozzarella, and a hint of truffle oil.",
+    "image_url": "../images/dish24.png"
+  },
+  {
+    "item_id": "MAG10023",
+    "name": "Quattro Formaggi Luxe",
+    "category": "pizza",
+    "price": 620.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Rich blend of four gourmet cheeses melted to perfection.",
+    "image_url": "../images/dish25.png"
+  },
+  {
+    "item_id": "MAG10024",
+    "name": "Spicy Tuscan Flame",
+    "category": "pizza",
+    "price": 590.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Fiery tomato base, tender chicken, green chillies.",
+    "image_url": "../images/dish26.png"
+  },
+  {
+    "item_id": "MAG10025",
+    "name": "Forest Fire Chicken",
+    "category": "pizza",
+    "price": 540.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Grilled chicken, onions, herbs, and a smoky kick.",
+    "image_url": "../images/dish27.png"
+  },
+  {
+    "item_id": "MAG10026",
+    "name": "Spicy Ember Pepperoni",
+    "category": "pizza",
+    "price": 590.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Bold pepperoni with a fiery twist.",
+    "image_url": "../images/dish28.png"
+  },
+  {
+    "item_id": "MAG10027",
+    "name": "Tropic Blaze Pizza",
+    "category": "pizza",
+    "price": 480.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Ham meets pineapple in a sweet-salty punch.",
+    "image_url": "../images/dish29.png"
+  },
+  {
+    "item_id": "MAG10028",
+    "name": "Inferno Rustica Chicken",
+    "category": "pizza",
+    "price": 590.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "spicy grilled chicken, arugula, onions, and mozzarella.",
+    "image_url": "../images/dish30.png"
+  },
+  {
+    "item_id": "MAG10029",
+    "name": "Zesty Mozza Greens",
+    "category": "salads",
+    "price": 280.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Zucchini ribbons, mozzarella, olives & basil.",
+    "image_url": "../images/dish31.png"
+  },
+  {
+    "item_id": "MAG10030",
+    "name": "Tuscan Bean Bowl",
+    "category": "salads",
+    "price": 300.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Mixed greens, cherry tomatoes, white beans & herbs.",
+    "image_url": "../images/dish32.png"
+  },
+  {
+    "item_id": "MAG10031",
+    "name": "Sunrise Chicken Salad",
+    "category": "salads",
+    "price": 320.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Mixed greens, soft-boiled egg, and cherry tomatoes.",
+    "image_url": "../images/dish33.png"
+  },
+  {
+    "item_id": "MAG10032",
+    "name": "Avocado Glaze Chicken",
+    "category": "salads",
+    "price": 350.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Avocado, mozzarella pearls, cherry tomatoes, balsamic",
+    "image_url": "../images/dish34.png"
+  },
+  {
+    "item_id": "MAG10033",
+    "name": "Honeycomb Butter Bars",
+    "category": "dessert",
+    "price": 230.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Crispy layered pastry with a honey glaze and buttery finish.",
+    "image_url": "../images/dish35.png"
+  },
+  {
+    "item_id": "MAG10034",
+    "name": "Mocha Bliss Cake",
+    "category": "dessert",
+    "price": 350.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Layers of coffee sponge, cocoa dust, and choco chips.",
+    "image_url": "../images/dish36.png"
+  },
+  {
+    "item_id": "MAG10035",
+    "name": "Cocoa Swirl Palmiers",
+    "category": "dessert",
+    "price": 200.0,
+    "stock": "In Stock",
+    "stock_class": "instock",
+    "description": "Crispy puff pastry swirls with chocolate and sugar.",
+    "image_url": "../images/dish37.png"
+  }
+]

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="menu.css" />
+  <title>Café Magari</title>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Panel -->
+    <div class="left-panel">
+      <div class="topFixed">
+        <div class="navbar inter">
+            <a href="index.html"><img class="logo" src="../images/logo.jpeg" alt="Cafe Magari"></a>
+            <div class="nav-right" style="display: flex; align-items: center; gap: 40px; margin-left: auto; margin-right: 5%;">
+                <div class="navbar_content">
+                    <p><a href="index.html" style="text-decoration:none; color:inherit;">Home</a></p>
+                    <p class="active-nav"><a href="menu.html" style="text-decoration:none; color:inherit;">Menu</a></p>
+                    <p>Events</p>
+                </div>
+                
+                <button class="cart-icon-btn" style="position: relative; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; padding: 0; outline: none; margin-left: 0; margin-right: 0;">
+                    <i class="fa-solid fa-cart-shopping cart" style="font-size: 20px; color: #11273F; margin: 0;"></i>
+                    <span class="cart-badge" style="position: absolute; top: -5px; right: -8px; background: #79A56E; color: white; border-radius: 50%; padding: 2px 6px; font-size: 12px; font-weight: bold;">0</span>
+                </button>
+                
+                <div class="user-auth-section" style="position:relative;">
+                    <div class="button" id="nav-signin-btn" onclick="window.location.href='login.html'" style="display:none; cursor:pointer;">
+                        <p>Sign in</p>
+                    </div>
+                    <div id="nav-user-menu" style="display:none; cursor:pointer;">
+                        <div style="width:28px; height:28px; border-radius:50%; background-color:#79A56E; color:white; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:14px;" id="nav-user-avatar">
+                            U
+                        </div>
+                        <div id="nav-user-dropdown" style="display:none; position:absolute; top:45px; right:0; background:white; box-shadow:0 4px 6px rgba(0,0,0,0.1); border-radius:8px; width:120px; text-align:left; overflow:hidden; z-index:100;">
+                            <a href="profile.html" style="display:block; padding:10px 15px; color:#11273F; text-decoration:none; border-bottom:1px solid #f0f0f0;">Profile</a>
+                            <a href="orders.html" style="display:block; padding:10px 15px; color:#11273F; text-decoration:none; border-bottom:1px solid #f0f0f0;">Orders</a>
+                            <a href="#" id="nav-logout-btn" style="display:block; padding:10px 15px; color:#d9534f; text-decoration:none;">Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="tabs">
+          <button class="tab inter active" onclick="showTab('all')">All</button>
+          <button class="tab inter" onclick="showTab('pastas')">Pastas</button>
+          <button class="tab inter" onclick="showTab('pizza')">Pizza</button>
+          <button class="tab inter" onclick="showTab('salads')">Salads</button>
+          <button class="tab inter" onclick="showTab('dessert')">Dessert</button>
+          
+          <div class="search-bar inter">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput" placeholder="Search for food, coffee, etc.." />
+          </div>
+        </nav>
+      </div>
+
+      <main class="main-content inter">
+        <div class="section-header">
+          <h2 class="inter">Choose Dishes</h2>
+          <div class="dropdown">
+            <select id="mainOrderTypeDropdown" class="inter">
+              <option value="delivery" selected>Delivery</option>
+              <option value="dinein">Dine In</option>
+            </select>
+          </div>
+        </div>
+      </main>
+
+        <div class="dish-grid" id="dishGrid">
+          <!-- Dish items will be loaded dynamically via fetch('/api/menu') -->
+        </div>
+      </main>
+    </div>
+    <!-- Right Panel -->
+    <div class="right-panel" id="imagePanel">
+      <img src="../images/book_bg.png" alt="Cafe Interior" />
+    </div>
+<!----------Cart------------------------------------------------------------------------------>
+    <!-- Right Panel (Cart View) -->
+<div class="cart-panel inter" id="cartPanel" style="display: none;">
+  <div class="cart-content">
+    <h2>Order #34562</h2>
+
+    <div class="order-type">
+      <button class="order-type-btn" data-type="dinein">Dine In</button>
+      <button class="order-type-btn active" data-type="delivery">Delivery</button>
+    </div>
+
+
+    <div class="cart-table">
+      <div class="cart-header">
+        <span>Item</span>
+        <span>Qty</span>
+        <span>Price</span>
+      </div>
+      <div class="cart-items">
+        <!-- Cart items will be added here by JS -->
+      </div>
+    </div>
+
+    <div class="cart-summary">
+      <div><span>Discount</span><span>Rs. 0</span></div>
+      <div><span>Sub total</span><span>Rs. 0.00</span></div>
+    </div>
+
+    <button class="payment-btn">Continue to Payment</button>
+  </div>
+</div>
+</div>
+
+<!-- --------confirm and payment ----------------------------------------------------------------- -->
+
+<!-- Confirm & Payment Panel -->
+<section id="confirmPaymentPanel" style="display: none;" class="confirm-payment-panel">
+  
+<!-- Confirm Section -->
+<div class="confirm-section inter">
+  <div class="confirm-header">
+    <button id="backToCartBtn">←</button>
+    <!-- <button class="add-order-btn">+</button> -->
+  </div>
+
+  <div class="confirm-title-row">
+    <h2>Confirmation</h2>
+    <button class="add-order-btn">+</button>
+  </div>
+  <span class="order-number">Order #34562</span>
+
+  <hr style="margin: 12px 0; border: 0; border-top: 1px solid #BCC9B4;">
+
+  <!-- Confirm items -->
+  <div class="confirm-items">
+    <!-- Example item -->
+    <!--
+    <div class="confirm-item">
+      <img src="../images/dish1.png" alt="Dish">
+      <div class="item-info">
+        <p>Spicy seasoned seafood noodles</p>
+        <small>Rs. 460</small>
+      </div>
+      <div class="quantity">2</div>
+    </div>
+    -->
+  </div>
+
+  <!-- Confirm summary -->
+  <div class="confirm-summary">
+    <hr style="margin: 12px 0; border: 0; border-top: 1px solid #BCC9B4;">
+    <div class="summary-row">
+      <span>Discount</span>
+      <span class="confirmDiscount">Rs. 0</span>
+    </div>
+    <div class="summary-row">
+      <span>Subtotal</span>
+      <span id="confirmSubtotal">Rs. 0.00</span>
+    </div>
+  </div>
+</div>
+
+  
+  <!-- Payment Section -->
+  <div class="payment-section inter">
+    
+    <h2>Payment</h2>
+    <p class="payment-subtitle">3 payment methods available</p>
+    <hr style="margin: 12px 0; border: 0; border-top: 1px solid #BCC9B4;">
+    <p class="subHead">Payment methods</p>
+    <div class="payment-methods">
+      <button class="payment-method active">Credit Card</button>
+      <button class="payment-method">Paypal</button>
+      <button class="payment-method">Cash</button>
+    </div>
+    
+    <form class="payment-form">
+      
+      <label>Cardholder Name</label>
+      <input type="text" placeholder="Levi Ackermann">
+      
+      <label>Card Number</label>
+      <input type="text" placeholder="2584 1421 0897 1244">
+      
+      <div style="display: flex; gap: 12px;">
+        <div style="flex: 1;">
+          <label>Expiration Date</label>
+          <input type="text" placeholder="02/2023">
+        </div>
+        <div style="flex: 1;">
+          <label>CVV</label>
+          <input type="text" placeholder="***">
+        </div>
+      </div>
+      <hr style="margin: 12px 0; border: 0; border-top: 1px solid #BCC9B4;">
+      <!-- Payment Buttons -->
+      <div class="payment-buttons">
+        <button type="button" class="cancel-btn">Cancel</button>
+        <button type="submit" class="confirm-payment-btn">Confirm Payment</button>
+      </div>
+      
+    </form>
+    
+  </div>
+</section>
+<div class="overlay"></div>
+
+
+
+
+
+<!-- --------js code for right panel change----------------------------------------------------- -->
+    <script>
+      function showTab(tabName) {
+        const dishes = document.querySelectorAll('.dish-card');
+
+        dishes.forEach(card => {
+          if (tabName === 'all' || card.dataset.category === tabName) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        document.querySelectorAll('.tabs .tab').forEach(tab => {
+          tab.classList.remove('active');
+          if (tab.innerText.toLowerCase().includes(tabName)) {
+            tab.classList.add('active');
+          }
+        });
+      }
+    </script>
+    <script>
+    const searchInput = document.getElementById('searchInput');
+
+    if (searchInput) {
+      searchInput.addEventListener('input', function () {
+        const query = this.value.toLowerCase();
+        const dishCards = document.querySelectorAll('.dish-card');
+
+        // Always switch to All tab when user types
+        showTab('all');
+
+        dishCards.forEach(card => {
+          const dishName = card.querySelector('.dishName').textContent.toLowerCase();
+
+          if (dishName.includes(query)) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+
+      searchInput.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter') {
+          event.preventDefault();
+
+          // Confirm All tab on Enter
+          showTab('all');
+
+          const query = this.value.toLowerCase();
+          const dishCards = document.querySelectorAll('.dish-card');
+
+          dishCards.forEach(card => {
+            const dishName = card.querySelector('.dishName').textContent.toLowerCase();
+
+            if (dishName.includes(query)) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        }
+      });
+    }
+    </script>
+
+    <script src="cart.js"></script>
+  <script src="auth_nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>Cafe Magari</title>
+</head>
+<body>
+    <!-- -----------NAVBAR--------------------------------------------------------------------------->
+    <div class="navbar inter">
+        <a href="index.html"><img class="logo" src="../images/logo.jpeg" alt="Cafe Magari"></a>
+        <div class="nav-right" style="display: flex; align-items: center; gap: 40px; margin-left: auto; margin-right: 5%;">
+            <div class="navbar_content">
+                <p class="active-nav"><a href="index.html" style="text-decoration:none; color:inherit;">Home</a></p>
+                <p><a href="menu.html" style="text-decoration:none; color:inherit;">Menu</a></p>
+                <p>Events</p>
+            </div>
+            <button class="cart-icon-btn" onclick="window.location.href='menu.html#cart';" style="position: relative; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; padding: 0; outline: none;">
+                <i class="fa-solid fa-cart-shopping cart" style="font-size: 20px; color: #11273F; margin: 0;"></i>
+                <span class="cart-badge" id="navbar-cart-badge" style="position: absolute; top: -5px; right: -8px; background: #79A56E; color: white; border-radius: 50%; padding: 2px 6px; font-size: 12px; font-weight: bold;">0</span>
+            </button>
+            
+            <div class="user-auth-section" style="position:relative;">
+                <div class="button" id="nav-signin-btn" onclick="window.location.href='login.html'">
+                    <p>Sign in</p>
+                </div>
+                <div id="nav-user-menu" style="display:none; cursor:pointer;">
+                    <div style="width:28px; height:28px; border-radius:50%; background-color:#79A56E; color:white; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:14px;" id="nav-user-avatar">
+                        A
+                    </div>
+                    <div id="nav-user-dropdown" style="display:none; position:absolute; top:45px; right:0; background:white; box-shadow:0 4px 6px rgba(0,0,0,0.1); border-radius:8px; width:120px; text-align:left; overflow:hidden; z-index:100;">
+                        <a href="profile.html" style="display:block; padding:10px 15px; color:#11273F; text-decoration:none; border-bottom:1px solid #f0f0f0;">Profile</a>
+                        <a href="orders.html" style="display:block; padding:10px 15px; color:#11273F; text-decoration:none; border-bottom:1px solid #f0f0f0;">Orders</a>
+                        <a href="#" id="nav-logout-btn" style="display:block; padding:10px 15px; color:#d9534f; text-decoration:none;">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -----------HERO------------------------------------------------------------------------------->
+    <div class="hero">
+        <img class="hero_head" src="../images/hero_head.png">
+        <div class="order_button inter" onclick="window.location.href='menu.html'" style="cursor:pointer;">
+            <p>Order now</p>
+        </div>
+        <div class="heroImg">
+            <img class="hero1" src="../images/hero1.png">
+            <img class="hero2" src="../images/hero2.png">
+            <img class="hero3" src="../images/hero3.png">
+            <img class="hero4" src="../images/hero4.png">
+            <img class="hero5" src="../images/hero5.png">
+            <img class="hero6" src="../images/hero6.png">
+            <img class="hero7" src="../images/hero7.png">
+            <img class="hero8" src="../images/hero8.png">
+            <img class="hero9" src="../images/hero9.png">
+            <img class="hero10" src="../images/hero10.png">
+            <img class="hero11" src="../images/hero11.png">
+            <img class="hero12" src="../images/hero12.png">
+            <img class="hero13" src="../images/hero13.png">
+            <img class="hero14" src="../images/hero14.png">
+        </div> 
+    </div>
+    <!-- -----------ABOUT----------------------------------------------------------------------------->
+    <div class="about">
+        <img class="leafs" src="../images/2leafs.png" alt="">
+        <img class="about_subhead" src="../images/about_subhead.png" alt="Chef's word">
+        <img class="about_head" src="../images/about_head.png" alt="What We believe In">
+        <img class="quote" src="../images/quote.png" alt="">
+        <p class="about_content1 inter"><i>As the chef of Café Magari, I hold close the values of hope and endless</i></p>
+        <p class="about_content2 inter"><i>
+            possibilities. Every dish we create is a celebration of flavors, crafted to inspire
+            joy and connection. At Magari, we believe that food is more than sustenance
+            it’s a journey of hope, a story of shared moments, and a taste of all that is
+            possible.</i></p>
+        <img class="about_name" src="../images/about_name.png" alt="Kevin Luo">
+        <p class="about_footer inter">Chef & Founder</p>
+        <img class="sign" src="../images/sign.png" alt="Kevin Luo">
+        <img class="chefimg" src="../images/chef1NBG.png" alt="">
+    </div>
+    <!-- -----------SPECIALITY--------------------------------------------------------------------------->
+    <div class="speciality">
+        <div class="pizza" >
+            <img class="pizza1" src="../images/mixPizza.png" alt="">
+            <img class="pizza2" src="../images/mixPizza.png" alt="">
+            <img class="pizza3" src="../images/mixPizza.png" alt="">
+            <img class="pizza4" src="../images/mixPizza.png" alt="">
+            <img class="pizza5" src="../images/mixPizza.png" alt="">
+            <img class="pizza6" src="../images/mixPizza.png" alt="">
+            <img class="pizza7" src="../images/mixPizza.png" alt="">
+        </div>
+        <div class="pizzaDesc" >
+            <img class="pizza1desc inter" src="../images/pizza1desc.png" alt="Spicy Jalapeno Pork">
+            <img class="pizza2desc inter" src="../images/pizza2desc.png" alt="Supreme Delight">
+            <img class="pizza3desc inter" src="../images/pizza3desc.png" alt="Four Cheese Special">
+            <img class="pizza4desc inter" src="../images/pizza4desc.png" alt="Spicy Salami">
+            <img class="pizza5desc inter" src="../images/pizza5desc.png" alt="Mushroom Arugula">
+            <img class="pizza6desc inter" src="../images/pizza6desc.png" alt="Mediterranean Veggie">
+            <img class="pizza7desc inter" src="../images/pizza7desc.png" alt="Pepperoni Classic">
+        </div>
+        <img class="speciality_head" src="../images/speciality_head.png" alt="What We Specialise In...">
+        <p class="speciality_content1 inter"> At Café Magari, our specialty lies in crafting authentic, wood-fired pizzas that bring a slice of Italy to your plate. From hand-stretched dough to the freshest ingredients, each pizza is a masterpiece, blending tradition with innovation. Whether you’re craving a classic favorite or something uniquely crafted, our pizzas are designed to bring people together, one slice at a time. </p>
+        <p class="speciality_content2 inter">We don’t just make pizzas—we create moments of pure indulgence, where simplicity meets perfection. At Magari, it’s all about possibility— <span style="color: #79A56E;"> exploring flavors, sharing moments, and savoring every bite.</span></p>
+    </div>
+    <!-- -----------GALLERY--------------------------------------------------------------------------->
+    <div class="gallery">
+        <img class="knot1" src="../images/knot.png">
+        <img class="gal_head" src="../images/gallery_head.png" alt="Hopeful Journeys, Memorable MomentS">
+        <img class="knot2" src="../images/knot.png">
+        <img class="gal_subhead" src="../images/gallery_subhead.png" alt="Since 1979">
+        <div class="oval_border_top" ></div>
+        <div class="oval1" ></div>
+            <div class="gal_imgs">
+                <img class="gal1" src="../images/gal1.png">
+                <img class="gal2" src="../images/gal2.png">
+                <img class="gal3" src="../images/gal3.png">
+                <img class="gal4" src="../images/gal4.png">
+                <img class="gal5" src="../images/gal5.png">
+                <img class="gal6" src="../images/gal6.png">
+                <img class="gal7" src="../images/gal7.png">
+                <img class="gal8" src="../images/gal8.png">
+                <img class="gal9" src="../images/gal9.png">
+                <img class="gal10" src="../images/gal10.png">
+                <img class="gal11" src="../images/gal11.png">
+                <img class="gal12" src="../images/gal12.png">
+                <img class="gal13" src="../images/gal13.png">
+                <img class="gal14" src="../images/gal14.png">
+                <img class="gal15" src="../images/gal15.png">
+            </div>
+        <div class="oval_border_bottom" ></div>
+        <div class="oval2" ></div>
+    </div>
+    <!----------TESTIMONIALS--------------------------------------------------------------------------->
+    <div class="testimonials" >
+        <img class="testimonials_head" src="../images/testimonials_head.png" alt="Testimonials">
+        <img class="leaf1" src="../images/leaf.png">
+        <img class="leaf2" src="../images/leaf.png">
+        <p class="testimonials_content inter" ><i>I love how Café Magari turns a simple meal into an experience. Their dishes are creative, delicious, and always leave me excited to come back for more!</i></p>
+        <p class="testimonials_footer inter">~Aaryan~</p>
+    </div>
+    <!-------------BOOK--------------------------------------------------------------------------->
+    <div class="book" >
+        <div class="oval3" ></div>
+        <img class="book_bg" src="../images/book_bg.png" alt="">
+        <div class="green_rectangle1" ></div>
+        <div class="green_rectangle2" ></div>
+        <div class="register inter" >
+            <img class="book_head" src="../images/book_head.png" alt="Book A Table">
+            <label for="name">Full Name</label>
+            <input type="text" id="full_name" required>
+            <label for="number">Phone No.</label>
+            <input type="number" id="phone_no" required>
+            <label for="date">Date</label>
+            <input type="date" id="date" required>
+            <label for="time">Time</label>
+            <input type="time" id="time" required>
+            <label for="count">No. of people</label>
+            <input type="number" id="count" required>
+            <input type="button" id="reserveBtn" value="Reserve" style="cursor: pointer;">
+        </div>
+    </div>
+    <!-------------FOOTER--------------------------------------------------------------------------->
+    <div class="footer inter" >
+        <img class="footer_logo" src="../images/logo_white.png" alt="Cafe' Magari">
+        <h4>Blogs</h4>
+        <ul>
+            <li><span style="font-weight: 600;">Savor Stories </span><span style="font-weight: 250;">– Where every dish tells a tale of flavor and culture.</span></li>
+            <li><span style="font-weight: 600;">Bite-Sized Adventures</span> <span style="font-weight: 250;">– Exploring the world one bite at a time.</span></li>
+            <li><span style="font-weight: 600;">The Flavor Chronicles</span> <span style="font-weight: 250;">– Your guide to culinary discoveries.</span></li>
+        </ul>
+        <h4>New Item</h4>
+        <ul>
+            <li>Gourmet Wanderer</li>
+            <li>Bite Bliss</li>
+            <li>Flavor Quest</li>
+        </ul>
+        <h4>Contact Us</h4>
+        <img class="icon_contact" src="../images/icon_contact.png" alt="">
+        <img class="icon_mail" src="../images/icon_mail.png" alt="">
+        <ul>
+            <li>230 665 6758</li>
+            <li>cafemagari@gmail.com</li>
+        </ul>
+        <h4>Follow us</h4>
+        <img class="icon_fb" src="../images/icon_fb.png" alt="">
+        <img class="icon_insta" src="../images/icon_insta.png" alt="">
+        <hr>
+        <p style=" position: absolute; font-size: small; font-weight: 200; margin-top: 372px; margin-left: 117px;">© 2019 All Rights Reserved</p>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="index.js"></script>
+    <script src="auth_nav.js"></script>
+</body>
+</html>
+
+<!-- Flask/Jinja2 version kept for reference
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>Cafe Magari</title>
+</head>
+<body>
+    ...
+</body>
+</html>
+-->
+

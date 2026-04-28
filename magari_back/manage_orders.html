@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Orders | Cafe Magari</title>
+  <link rel="stylesheet" href="manage_orders.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-...your-integrity..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img class="logo" src="../images/logo_green.png" alt="Cafe Magari">
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item">Dashboard</a>
+        <a href="manage_menu.html" class="nav-item">Menu</a>
+        <a href="#" class="nav-item active">Order</a>
+      </nav>
+      <button class="logout-btn">Logout</button>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <!-- Top Header -->
+      <div class="top-header">
+        <h1 class="orders-heading">Orders</h1>
+        <div class="actions-bar">
+          <!-- <button class="new-order-btn">Add New Order</button> -->
+          <!-- <div class="user-icons">
+            <span>🔔</span>
+            <span>👤</span>
+          </div> -->
+        </div>
+      </div>
+
+     <!-- Filter Tabs -->
+<div class="filter-tabs">
+  <div class="tab-buttons">
+    <button class="tab active" data-tab="all">All</button>
+    <button class="tab" data-tab="in-process">In Process</button>
+    <button class="tab" data-tab="completed">Completed</button>
+    <button class="tab" data-tab="cancelled">Cancelled</button>
+  </div>
+  
+  <div class="search-bar inter">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="searchInput" placeholder="Search by name or ID" />
+  </div>
+</div>
+
+
+      <!-- Orders Grid -->
+<div class="orders-grid" id="all-orders">
+  <!-- Orders will be dynamically loaded here by manage_orders.js -->
+</div>
+  </div>
+      <div class="orders-grid" id="cancelled-orders" style="display: none;">
+  <!-- deleted cards will go here -->
+</div>
+<div class="orders-grid" id="in-process-orders" style="display: none;"></div>
+<div class="orders-grid" id="completed-orders" style="display: none;"></div>
+    </main>
+  </div>
+  <script src="manage_orders.js"></script>
+</body>
+</html>

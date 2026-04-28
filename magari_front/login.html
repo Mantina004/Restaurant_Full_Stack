@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | Café Magari</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="login.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <button onclick="window.history.length > 1 ? window.history.back() : window.location.href='index.html'" style="position: absolute; z-index: 10; background: none; border: none; cursor: pointer; padding: 10px; margin-left: 2%; margin-top: 2.3%;">
+        <i class="fa-solid fa-arrow-left" style="font-size: 20px; color: #11273F;"></i>
+    </button>
+    <a href="index.html"><img class="logo" src="../images/logo.jpeg" alt="Cafe Magari" style="margin-left: 5vw;"></a>
+    <div class="login-container">
+        <div class="form-section">
+            <div class="heading-group">
+                <h2>Sign in to your account</h2>
+                <p class="subtitle">A few clicks away from delicious possibilities.</p>
+            </div>
+            <form id="login-form">
+                <div class="form-wrapper">
+                    <div class="form-group">
+                        <label for="phone">Phone number</label>
+                        <input type="text" id="phone" placeholder="Enter phone number" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter password" required />
+                        <div class="forgot-link">
+                            <a href="#">Forgot password?</a>
+                        </div>
+                    </div>
+                    <div class="button-row">
+                        <button type="submit" class="sign-in-btn">Sign in</button>
+                        <button type="button" class="google-btn">
+                            <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google icon" />
+                            Sign-in with Google
+                        </button>
+                    </div>
+                </div>
+            </form>
+            <p class="bottom-link">Don’t have an account? <a href="signup.html">Sign up</a></p>
+        </div>
+        <div class="image-section"></div>
+    </div>
+<script src="login.js"></script>
+</body>
+</html>
+
+<!-- Flask version
+<!DOCTYPE html>
+<html lang="en">
+...
+</html>
+-->
+
+

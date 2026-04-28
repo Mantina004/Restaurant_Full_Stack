@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Orders | Café Magari</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="menu.css" />
+  <style>
+    body { background-color: #F9F9F9; margin: 0; padding: 0; }
+    
+    .tracking-card {
+        background: white; border-radius: 12px; padding: 25px; width: 450px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid #f0f0f0; margin-bottom: 20px;
+    }
+    
+    .tracking-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #eee; padding-bottom: 15px; margin-bottom: 15px; }
+    .tracking-badge { font-size: 14px; font-weight: bold; background: #79A56E; color: white; padding: 5px 10px; border-radius: 4px; }
+    .tracking-top-right { text-align: right; }
+    .tracking-status { font-weight: bold; font-size: 18px; margin-bottom: 5px; }
+    .tracking-date { color: #888; font-size: 13px; }
+    
+    .tracking-table { width: 100%; text-align: left; border-collapse: collapse; margin-bottom: 15px; }
+    .tracking-table th { color: #888; font-weight: 400; padding-bottom: 8px; font-size: 14px; }
+    .tracking-table td { padding: 8px 0; font-size: 15px; border-bottom: 1px solid #f9f9f9; }
+    
+    .tracking-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; padding-top: 15px; }
+    .tracking-subtotal { font-weight: bold; font-size: 18px; color: #11273F; }
+    .tracking-type { background: #f0f0f0; padding: 5px 12px; border-radius: 20px; font-size: 13px; font-weight: bold; color: #555; }
+    
+    /* Status Colors */
+    .status-In-Kitchen { color: #E6A23C; }
+    .status-Cooking { color: #409EFF; }
+    .status-Out-for-Delivery { color: #9A6DD7; }
+    .status-Delivered { color: #67C23A; }
+    .status-Served { color: #67C23A; }
+    .status-Cancelled { color: #F56C6C; }
+
+    .navbar {
+        width: 100%;
+        height: 72px;
+        background-color: #F9F9F9;
+        display: flex;
+        align-items: center;
+        /* margin-bottom: 20px; */
+    }
+    .logo {
+        width: 210px;
+        display: block;
+        margin-left: 2vw;
+    }
+    .navbar_content {
+        display: flex;
+        gap: 50px;
+        margin: 0;
+        padding: 0;
+    }
+    .navbar_content p {
+        font-size: 14px;
+        display: inline-block;
+        cursor: pointer;
+    }
+    .cart {
+        width: 28px;
+        margin: 0;
+    }
+    .button {
+        width: 80px;
+        height: 33px;
+        background-color: #79A56E;
+        border-radius: 16px;
+        display: inline-flex;
+        font-size: 14px;
+        font-weight: 500;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }
+    .button:hover {
+        background-color: rgba(60, 107, 47, 1); 
+        cursor: pointer;
+    }
+  </style>
+</head>
+<body class="inter">
+  
+  <div class="navbar inter" style="position: fixed; top: 0; left: 0; width: 100%; z-index: 100; margin: 0; box-sizing: border-box;">
+      <a href="index.html"><img class="logo" src="../images/logo.jpeg" alt="Cafe Magari"></a>
+      <div class="nav-right" style="display: flex; align-items: center; gap: 40px; margin-left: auto; margin-right: 5%;">
+          <div class="navbar_content">
+              <p><a href="index.html" style="text-decoration:none; color:inherit;">Home</a></p>
+              <p><a href="menu.html" style="text-decoration:none; color:inherit;">Menu</a></p>
+              <p>Events</p>
+          </div>
+          <button class="cart-icon-btn" onclick="window.location.href='menu.html'" style="position: relative; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; padding: 0; outline: none;">
+              <i class="fa-solid fa-cart-shopping cart" style="font-size: 20px; color: #11273F; margin: 0;"></i>
+              <span class="cart-badge" id="orders-cart-badge" style="position: absolute; top: -5px; right: -8px; background: #79A56E; color: white; border-radius: 50%; padding: 2px 6px; font-size: 12px; font-weight: bold;">0</span>
+          </button>
+          
+          <div class="user-auth-section" style="position:relative;">
+              <div class="button" id="nav-signin-btn" onclick="window.location.href='login.html'">
+                  <p>Sign in</p>
+              </div>
+              <div id="nav-user-menu" style="display:none; cursor:pointer;">
+                  <div style="width:28px; height:28px; border-radius:50%; background-color:#79A56E; color:white; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:14px;" id="nav-user-avatar">
+                      A
+                  </div>
+                  <div id="nav-user-dropdown" style="display:none; position:absolute; top:45px; right:0; background:white; box-shadow:0 4px 6px rgba(0,0,0,0.1); border-radius:8px; width:120px; text-align:left; overflow:hidden; z-index:100;">
+                      <a href="profile.html" style="display:block; padding:10px 15px; color:#11273F; text-decoration:none; border-bottom:1px solid #f0f0f0;">Profile</a>
+                      <a href="orders.html" style="display:block; padding:10px 15px; color:#11273F; text-decoration:none; border-bottom:1px solid #f0f0f0;">Orders</a>
+                      <a href="#" id="nav-logout-btn" style="display:block; padding:10px 15px; color:#d9534f; text-decoration:none;">Logout</a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+
+  <div style="padding: 0 40px; margin-top: 100px;">
+    <div class="section-header" style="margin-bottom: 20px;">
+      <h2 class="inter" style="font-size: 20px; font-weight: 600; margin: 0;">Your Orders</h2>
+    </div>
+    <hr style="border: 0; border-top: 1.5px solid #BCC9B4; margin-bottom: 30px;">
+    
+    <div id="current-orders-container" style="display: flex; gap: 30px; flex-wrap: wrap; margin-bottom: 50px; justify-content: flex-start; align-items: flex-start;">
+      <h3 style="color:#aaa;" id="current-orders-empty">No active orders right now.</h3>
+    </div>
+
+    <div class="section-header" style="margin-top: 40px; margin-bottom: 20px;">
+      <h2 class="inter" style="font-size: 20px; font-weight: 600; margin: 0;">Past Orders</h2>
+    </div>
+    <hr style="border: 0; border-top: 1.5px solid #BCC9B4; margin-bottom: 30px;">
+    
+    <div id="past-orders-container" style="display: flex; gap: 30px; flex-wrap: wrap; justify-content: flex-start; align-items: flex-start; padding-bottom: 50px;">
+      <!-- Past orders go here -->
+    </div>
+  </div>
+
+  <script src="auth_nav.js"></script>
+  <script src="orders.js"></script>
+</body>
+</html>
